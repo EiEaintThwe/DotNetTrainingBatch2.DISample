@@ -1,0 +1,6 @@
+@DotNetTrainingBatch2.DISample_HostAddress = http://localhost:5250
+
+GET {{DotNetTrainingBatch2.DISample_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
