@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.36408.4 d17.14
+VisualStudioVersion = 17.14.36408.4
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DotNetTrainingBatch2.DISample", "DotNetTrainingBatch2.DISample\DotNetTrainingBatch2.DISample.csproj", "{CDADFD99-7C89-4340-9DC9-2617FD47EF55}"
 EndProject
@@ -10,6 +10,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DotNetTrainingBatch2.DISample.BL", "DotNetTrainingBatch2.DISample.BL\DotNetTrainingBatch2.DISample.BL.csproj", "{86DE4954-3BD0-42E8-982F-05C9298B8DB2}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DotNetTrainingBatch2.DISample.DA", "DotNetTrainingBatch2.DISample.DA\DotNetTrainingBatch2.DISample.DA.csproj", "{2400A32B-5852-42CE-B905-BF3B75CD18D9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DotNetTrainingBatch2.DISample.ConsoleClientApp", "DotNetTrainingBatch2.DISample.ConsoleClientApp\DotNetTrainingBatch2.DISample.ConsoleClientApp.csproj", "{B45B670C-6374-4D13-9AC9-846320779AEA}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -33,6 +35,10 @@ Global
 		{2400A32B-5852-42CE-B905-BF3B75CD18D9}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2400A32B-5852-42CE-B905-BF3B75CD18D9}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2400A32B-5852-42CE-B905-BF3B75CD18D9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B45B670C-6374-4D13-9AC9-846320779AEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B45B670C-6374-4D13-9AC9-846320779AEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B45B670C-6374-4D13-9AC9-846320779AEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B45B670C-6374-4D13-9AC9-846320779AEA}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
